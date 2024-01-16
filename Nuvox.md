@@ -1,0 +1,12 @@
+- Bioengineered servitor species whose creators are long dead and forgotten.
+- Specialized bodies and mix and match physiology due to being mostly engineered.
+- Almost entirely reside in spacecraft and stations.
+- Maintain and operate the largest known gate network in the local cluster.
+- Will actively contact new spacefaring cultures without FTL of their own to give them the technology to build a gate to connect to the local cluster network.
+- Lease the technology and exotic materials to build more gates to interested parties at very low cost, in return for an exclusive contract over the ownership and operation of the gate as part of their network when it is completed.
+- Emphatically neutral: the gate network is open to everyone, no question, other than those who attack the gate network itself.
+- Also provide FTL comms via their gate network. Net neutrality!
+- Leverage access to the gate network to maintain their neutrality: attempts to strongarm or coopt the gates just get the offending party cut off from the rest of the local cluster.
+- License fees, logistics, renting out labourers, etc. are used to maintain a mercenary fleet with an exclusive contract to defend the gate network. They also work with the Coast Guard for incidents that threaten to spill over into the gate network.
+- They are known for being very dependable within the confines of whatever contract you have signed with them. The culture as a whole operates on the back of their reputation, so violating a contract is an extremely big deal and offenders are dealt with harshly.
+- Their inward focus as a culture causes many to view them as xenophobic or isolationist, but they are more just defensively oriented and largely disinterested in the minutiae of other cultures. Individuals or clades have been known to leave the shoal and relocate to colonies or stations belonging to other cultures temporarily or in the long term.
