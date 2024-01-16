@@ -1,0 +1,14 @@
+Very WIP!
+- Long-range surveys locate [Novika] and identify it as perfect for life, with minimal complex lifeforms on the surface (mostly mosses and algae).
+- Many interested parties send slow-boat colony ships to the planet. One of the largest is from Sol and has the resources/tech to build a gate to link back to the rest of the local cluster. The gate will be handed over to the nuvox after the colony is officially self-supporting.
+- It takes decades to get there and decades more to get the colony set up. Many ships arrive from many different and often competing blocs, and set up independent colonies across the surface.
+- The survey data turns out to have been rushed and incomplete. Local pathogens attack crops and livestock, causing widespread famine in the human and nucat settlements. The nuskrell reach out with aquaculture food sources and other support and prevent the crises from becoming a widespread loss of life.
+- Over the course of the decades it takes to bootstrap the industry needed to get the gate into operation, many of the disparate colonies on the surface come to rely on each other as trading partners and in a more general social sense. Cultural exchange, inter-colony support, etc. develop into a genuine multicultural identity for many.
+- The gate is completed and activated. Real-time contact is resumed with the homeworlds, many of whom are eager to find out who has control of the new colony world.
+- Details TBD - the ownership situation is untenable for the humans and the nucats and boils over into a shooting war for control of the gate. The gate hasn't been formally handed over to the nuvox so they are keeping right out of it.
+- Overly enthusiastic attacks in the asteroid belt draw the Novika mantid clusters into the war as well.
+- Conflict is historically called the Three Star War, and lasts for six months before the Novika colony strike a deal with the nuvox and occupy the gate complex with their tacit approval. They shut the gate down, stranding human and gnoll forces in the sector with no way to resupply from hostile mantids and Novikan parties.
+- With the nuvox assisting, Novika's emergency interim government brokers a deal with the gnolls and humans to recognize the colony as independent. They reopen the gate to public transit but heavily restrict the travel of military ships and impose heavy tarifs on human and gnoll commercial use of the gate (nuskrell and mantids are excepted because they like those folks).
+- With the war over, Novika refuses to release the gate back to the vox, citing the delicacy of the peace and their need for it to work as leverage. They claim the agreement specified handing it over when the colony was self-sufficient and that the political situation makes it untenable. 
+- This very much pisses the nuvox off and they withdraw all military and logistical support other than a skeleton crew keeping the gate functional for the expected future handover.
+- Current time.
