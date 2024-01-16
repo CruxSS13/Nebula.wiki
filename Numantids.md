@@ -1,0 +1,9 @@
+- Eusocial, large long-lived clusters of queens managing thousands of short-lived workers
+- Caste of surgically/chemically neotenal queens serving as middle managers and representatives to the outside world (dealates in old mantid lore)
+- Homeworld has long since been vacated and left in a state of pristine monument under the care of a functionally monastic order of volunteer queens.
+- Everyone else lives in asteroid colonies or in hives on barren planets, or less commonly in space stations and habitats (uncommon for workers as there is very little manual labour needed).
+- Very oriented around digging up and refining raw meterials. Very strong in material sciences and engineering. 
+- Colonies often hire out swarms of workers for manual labour to other parties to supplement income from mining/fabrication.
+- Very focused on mining and industry; the worker caste exists to support the colony, not for themselves. Leisure is not totally unheard of but tends to be oriented around self improvement or teambuilding. It is not uncommon (but is considered gauche to say out loud) for the queens to consider workers expendable. (very landlord class of them)
+- Queens and dealates are more focused around administration and management as jobs but also become scientists, artists, diplomats, etc: white collar and creative work is almost exclusively done by non-workers though workers will fill support and logistics roles around those jobs.
+- No central government, just a very complex web of inter-cluster alliances and feuds. Individual colonies form agreements with the systems they take up residence in but since they only really care about non-habitable places and are generally very open to trade, this has rarely been an issue.
